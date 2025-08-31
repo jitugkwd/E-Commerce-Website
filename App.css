@@ -1,0 +1,48 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-icon {
+  cursor: pointer;
+}
+
+/* Account Page */
+.account-page .form-container {
+  max-width: 300px;
+  margin: auto;
+}
+
+.form-btn span {
+  cursor: pointer;
+}
+
+#Indicator {
+  width: 100px;
+  height: 3px;
+  background: #ff523b;
+}
+
+/* Footer */
+.footer {
+  background: #000;
+  color: #fff;
+  padding: 20px 0;
+}
+
+.footer ul {
+  list-style: none;
+}
